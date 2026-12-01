@@ -9,7 +9,7 @@
 | 腹部及骨盆 CT（靜脈注射顯影劑） | 通常適當 | 可能適當 |
 | 腹部及骨盆 MRI（無靜脈顯影劑） | 可能適當 | 通常適當 |
 
-## 十字矩陣怎麼讀
+## 交叉矩陣怎麼讀
 
 橫軸問「未懷孕時是否列為通常適當」，由左至右為否、是。縱軸問「已懷孕時是否列為通常適當」，由下至上為否、是。腹部超音波和無靜脈顯影劑 MRI 在左上，靜脈顯影 CT 在右下，腹部 X 光在左下。右上只表示本教材所選四項中沒有符合者。
 
@@ -17,6 +17,6 @@
 
 ## 醫學依據
 
-American College of Radiology. *ACR Appropriateness Criteria® Right Lower Quadrant Pain: 2022 Update.* J Am Coll Radiol. 2022;19(11 Suppl):S445–S461。情境 2、3 為分級依據；十字矩陣與 Agent 練習由本教材整理。
+American College of Radiology. *ACR Appropriateness Criteria® Right Lower Quadrant Pain: 2022 Update.* J Am Coll Radiol. 2022;19(11 Suppl):S445–S461。情境 2、3 為分級依據；交叉矩陣與 Agent 練習由本教材整理。
 
 [ACR 指引全文](https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=21) · [期刊 DOI](https://doi.org/10.1016/j.jacr.2022.09.011)
